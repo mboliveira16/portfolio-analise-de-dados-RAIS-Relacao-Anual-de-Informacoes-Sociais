@@ -1,5 +1,26 @@
 # 📊 RAIS Rio de Janeiro — Análise do Emprego Formal com Python, BigQuery e Power BI
 
+## Dashboard – Visão Geral
+
+![Dashboard Visão Geral](P4(1).png)
+
+## Análise de Vale-Pedágio Obrigatório (VPO)
+
+![Análise de Vale-Pedágio Obrigatório (VPO)](P2.png)
+
+## Perfil dos Transportadores e Histórico RNTRC
+
+![Perfil dos Transportadores e Histórico RNTRC](P3.png)
+
+## CIOT e Inteligência Geográfica
+
+![CIOT e Inteligência Geográfica](P4.png)
+
+## Perfil e Idade da Frota
+
+![Perfil e Idade da Frota](P5.png)
+
+
 ## 🎯 Sobre o projeto
 
 Este projeto tem como objetivo analisar o mercado de trabalho formal do estado do Rio de Janeiro utilizando dados da **RAIS (Relação Anual de Informações Sociais)**, disponibilizados pelo Ministério do Trabalho e Emprego (MTE).
@@ -276,56 +297,6 @@ O pipeline contempla verificações para avaliar:
 
 Essas verificações são fundamentais para garantir maior confiabilidade nas análises.
 
-## 📁 Estrutura do repositório
-
-```text
-rais-rj-analise/
-│
-├── README.md
-│
-├── notebooks/
-│   └── rais_rj_pipeline.ipynb
-│
-├── dados/
-│   ├── raw/
-│   ├── processed/
-│   └── exports/
-│
-├── sql/
-│   ├── 01_staging.sql
-│   ├── 02_dimensions.sql
-│   ├── 03_facts.sql
-│   └── 04_auditoria.sql
-│
-├── powerbi/
-│   └── dashboard_rais_rj.pbix
-│
-└── imagens/
-    ├── visao_geral.png
-    ├── setores_salarios.png
-    ├── perfil_trabalhadores.png
-    ├── movimentacao.png
-    └── empresas.png
-```
-
-*Observação: a estrutura acima é uma sugestão de organização do repositório. Ajuste os nomes e diretórios aos arquivos efetivamente publicados.*
-
-## 🚀 Como executar o projeto
-
-1. Criar um projeto no Google Cloud e habilitar o BigQuery.
-2. Abrir o Google Colab.
-3. Importar o notebook `rais_rj_pipeline.ipynb`.
-4. Configurar o ID do projeto, ano de referência e modo de carregamento.
-5. Disponibilizar os arquivos da RAIS.
-6. Executar o pipeline para filtrar e preparar os dados do Rio de Janeiro.
-7. Executar as etapas SQL no BigQuery.
-8. Realizar as verificações de auditoria.
-9. Exportar as tabelas finais em CSV.
-10. Importar os arquivos no Power BI Desktop.
-11. Configurar os relacionamentos e as medidas DAX.
-12. Construir e validar as cinco páginas do dashboard.
-
-**Importante:** a lógica do pipeline foi testada inicialmente com dados sintéticos. A execução com os arquivos originais e no BigQuery real, assim como a auditoria dos resultados, ainda precisa ser concluída.
 
 ## ⚠️ Limitações da análise
 
@@ -357,10 +328,6 @@ Este projeto demonstra conhecimentos práticos em:
 **Ministério do Trabalho e Emprego — RAIS**
 
 Portal oficial: https://www.gov.br/trabalho-e-emprego/
-
-Os dados utilizados devem ser identificados pelo ano de referência e pela versão dos arquivos disponibilizados pelo MTE.
-
----
 
 ## 👨‍💻 Considerações finais
 
