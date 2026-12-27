@@ -4,21 +4,21 @@
 
 ![Dashboard Visão Geral](P4(1).png)
 
-## Análise de Vale-Pedágio Obrigatório (VPO)
+## Setores e salários
 
-![Análise de Vale-Pedágio Obrigatório (VPO)](P2.png)
+![Setores e salários](P4(2).png)
 
-## Perfil dos Transportadores e Histórico RNTRC
+## Perfil e desigualdade
 
-![Perfil dos Transportadores e Histórico RNTRC](P3.png)
+![Perfil e desigualdade](P4(3).png)
 
-## CIOT e Inteligência Geográfica
+## Movimentação
 
-![CIOT e Inteligência Geográfica](P4.png)
+![Movimentação](P4(4).png)
 
-## Perfil e Idade da Frota
+## Empresas
 
-![Perfil e Idade da Frota](P5.png)
+![Empresas](P4(5).png)
 
 
 ## 🎯 Sobre o projeto
