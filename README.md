@@ -115,6 +115,8 @@ O relatório foi planejado para responder a diferentes perguntas sobre o mercado
 
 ### 1. Visão geral do emprego formal
 
+![Dashboard Visão Geral](P4(1).png)
+
 **Objetivo:** identificar a distribuição territorial dos empregos no estado.
 
 Indicadores:
@@ -131,6 +133,8 @@ Visualizações:
 **Insight investigado:** verificar o nível de concentração dos empregos na capital e nos principais municípios do estado.
 
 ### 2. Setores econômicos e salários
+
+![Setores e salários](P4(2).png)
 
 **Objetivo:** identificar os setores que mais empregam e aqueles que apresentam melhores remunerações.
 
@@ -149,6 +153,8 @@ Visualizações:
 
 ### 3. Perfil dos trabalhadores e desigualdade
 
+![Perfil e desigualdade](P4(3).png)
+
 **Objetivo:** analisar as características demográficas e educacionais dos trabalhadores.
 
 Indicadores:
@@ -166,6 +172,8 @@ Visualizações:
 
 ### 4. Movimentação do mercado de trabalho
 
+![Movimentação](P4(4).png)
+
 **Objetivo:** analisar a dinâmica de admissões e desligamentos.
 
 Indicadores:
@@ -182,6 +190,8 @@ Visualizações:
 **Insight investigado:** identificar períodos de maior contratação, retração do emprego e possíveis padrões de sazonalidade.
 
 ### 5. Perfil das empresas e estabelecimentos
+
+![Empresas](P4(5).png)
 
 **Objetivo:** compreender a estrutura empresarial relacionada ao emprego formal.
 
